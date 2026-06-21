@@ -1,0 +1,87 @@
+:root {
+    --bg-start: #0c1220;
+    --bg-end: #1d293f;
+    --card-bg: rgba(15, 23, 42, 0.96);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --text-color: #f8fafc;
+    --panel-color: #17213b;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-color);
+}
+
+.calculator-card {
+    width: min(100%, 380px);
+    border-radius: 1.25rem;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+}
+
+.calculator-card .card-body {
+    padding: 2rem;
+}
+
+.calculator-card .card-title {
+    margin-bottom: 1.25rem;
+    color: var(--text-color);
+}
+
+#numero {
+    border-radius: 1rem;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.btn {
+    border-radius: 1rem;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+#resultado {
+    transition: color 0.3s ease;
+}
+
+.historico {
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.historico .list-group-item {
+    background: var(--panel-color);
+    border: none;
+    border-radius: 0.9rem;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+}
+
+.historico .list-group-item:nth-child(odd) {
+    background: #1f2a48;
+}
+
+.historico::-webkit-scrollbar {
+    width: 6px;
+}
+
+.historico::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.5);
+    border-radius: 10px;
+}
+
+.historico::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.8);
+}
+
+@media (max-width: 420px) {
+    .calculator-card .card-body {
+        padding: 1.5rem;
+    }
+}
